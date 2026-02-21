@@ -34,3 +34,9 @@ outputType = "webview"
 [[ports]]
 localPort = 5000
 externalPort = 80
+
+[deployment]
+deploymentTarget = "autoscale"
+publicDir = "dist/public"
+run = ["npm", "run", "start"]
+build = ["npm", "run", "build"]
