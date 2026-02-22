@@ -79,7 +79,7 @@ const sections = [
     title: "10. Changes to This Policy",
     content: [
       "We reserve the right to update this Policy at any time. Material changes will be communicated through the Platform or via email to registered users. Your continued use of the Platform after any changes constitutes acceptance of the updated Policy.",
-      "For questions, concerns, or requests regarding this Privacy Policy, please contact us at privacy@stratify.xyz.",
+      "For questions, concerns, or requests regarding this Privacy Policy, please contact us at privacy@stratify-protocol.xyz.",
     ],
   },
 ];

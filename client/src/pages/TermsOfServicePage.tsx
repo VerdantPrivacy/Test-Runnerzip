@@ -86,7 +86,7 @@ const sections = [
   {
     title: "11. Dispute Resolution",
     content: [
-      "11.1 Informal Resolution: Before initiating any formal dispute resolution proceeding, you agree to first attempt to resolve any dispute informally by contacting us at legal@stratify.xyz. We will attempt to resolve the dispute informally within 30 days.",
+      "11.1 Informal Resolution: Before initiating any formal dispute resolution proceeding, you agree to first attempt to resolve any dispute informally by contacting us at legal@stratify-protocol.xyz. We will attempt to resolve the dispute informally within 30 days.",
       "11.2 Arbitration: Any dispute that cannot be resolved informally shall be resolved through binding arbitration in accordance with the rules of a mutually agreed-upon arbitration body. The arbitration shall be conducted in English.",
       "11.3 Class Action Waiver: You agree that any dispute resolution proceedings will be conducted only on an individual basis and not in a class, consolidated, or representative action.",
     ],
@@ -106,7 +106,7 @@ const sections = [
       "13.2 Severability: If any provision of these Terms is found to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",
       "13.3 Waiver: The failure of Stratify to enforce any right or provision of these Terms shall not constitute a waiver of such right or provision.",
       "13.4 Assignment: You may not assign or transfer these Terms or any rights or obligations hereunder without our prior written consent. We may assign these Terms without restriction.",
-      "For questions regarding these Terms of Service, please contact us at legal@stratify.xyz.",
+      "For questions regarding these Terms of Service, please contact us at legal@stratify-protocol.xyz.",
     ],
   },
 ];
