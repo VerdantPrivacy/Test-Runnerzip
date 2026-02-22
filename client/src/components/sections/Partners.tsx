@@ -1,5 +1,5 @@
 const partners = [
-  ["JUPITER", "RAYDIUM", "MARINADE"],
+  ["OPENCLAW AI", "JUPITER", "RAYDIUM"],
   ["PHANTOM", "SOLFLARE", "HELIUS"],
 ];
 
@@ -34,9 +34,15 @@ export default function Partners() {
                         pi < row.length - 1 ? "border-r border-[#D4D4D4]" : ""
                       }`}
                     >
-                      <span className="text-[#0D0D0D] font-bold text-sm lg:text-base tracking-[0.15em] uppercase">
-                        {partner}
-                      </span>
+                      {partner === "OPENCLAW AI" ? (
+                        <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer" className="text-[#0D0D0D] font-bold text-sm lg:text-base tracking-[0.15em] uppercase hover:text-[#059669] transition-colors">
+                          {partner}
+                        </a>
+                      ) : (
+                        <span className="text-[#0D0D0D] font-bold text-sm lg:text-base tracking-[0.15em] uppercase">
+                          {partner}
+                        </span>
+                      )}
                     </div>
                   ))}
                 </div>

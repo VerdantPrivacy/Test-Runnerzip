@@ -5,6 +5,7 @@ const features = [
   "Dedicated RPC Nodes",
   "Solana Validator Clusters",
   "Zero-Latency Execution",
+  "OpenClaw AI-Powered Agents",
 ];
 
 export default function Infrastructure() {

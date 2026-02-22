@@ -34,8 +34,21 @@ export default function Hero() {
             <p className="text-[#999] text-base lg:text-lg max-w-md leading-relaxed font-mono text-sm">
               Build trading strategies in natural language.{" "}
               Deploy across DEXs and CEXs.{" "}
-              Sub-250ms execution. No infra needed.
+              Sub-250ms execution. Powered by{" "}
+              <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer" className="text-[#8CF2C3] hover:underline">OpenClaw AI</a>.
             </p>
+
+            <div className="flex items-center gap-3 mt-1 mb-1">
+              <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-3 py-1.5 bg-[#1a1a1a] border border-[#333] rounded-lg hover:border-[#8CF2C3] transition-all">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <circle cx="8" cy="8" r="6" stroke="#8CF2C3" strokeWidth="1.5" fill="none" />
+                  <path d="M5 8.5C5 7 6.5 5.5 8 5.5C9.5 5.5 11 7 11 8.5" stroke="#8CF2C3" strokeWidth="1.2" strokeLinecap="round" />
+                  <circle cx="6.5" cy="7" r="0.8" fill="#8CF2C3" />
+                  <circle cx="9.5" cy="7" r="0.8" fill="#8CF2C3" />
+                </svg>
+                <span className="text-[#8CF2C3] text-[10px] font-mono tracking-widest uppercase">POWERED BY OPENCLAW</span>
+              </a>
+            </div>
 
             <div className="flex flex-wrap gap-3 mt-2">
               <LinkToApp className="px-7 py-3.5 bg-[#8CF2C3] text-[#0D0D0D] font-bold text-sm rounded-lg hover:bg-[#6BD4A5] transition-all tracking-wider uppercase">

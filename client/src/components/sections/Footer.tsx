@@ -39,7 +39,8 @@ export default function Footer() {
               <span className="text-white font-bold text-lg tracking-wider">STRATIFY</span>
             </a>
             <p className="text-[#666] text-sm font-mono leading-relaxed mb-6 max-w-[220px]">
-              The strategy superapp for agentic finance. Built for Solana.
+              The strategy superapp for agentic finance. Built for Solana. Powered by{" "}
+              <a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer" className="text-[#8CF2C3] hover:underline">OpenClaw AI</a>.
             </p>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-[#8CF2C3] animate-pulse-dot" />
